@@ -1,6 +1,6 @@
 # MARBITS Documentation
 
-This is the documentation of the marbits HPC. Here you'll find information on how to access marbits and run jobs there. This documentation is a good starting point, but all the real-time conversation is happening at our [slack group](https://marbits.slack.com/signup) (sign up!). Also consider visiting the [website](https://marbits.icm.csic.es/) and don't forget to [cite marbits](faq#how-do-i-cite-marbits-in-my-scientific-work) in your scientific work. 
+This is the documentation of the marbits HPC. Here you'll find information on how to access marbits and run jobs there. This documentation is a good starting point, but all the real-time conversation is happening at the [Discussion section](https://github.com/marbits-icm/marbits-public/discussions). If you have any issue (app request, bug, new user request...) please open a new [Issue](https://github.com/marbits-icm/marbits-public/issues). Notice that your interactions with the admins and other users will be better if you have a github user. Add yours [here](https://github.com/marbits-icm/marbits-public/discussions/6). Also consider visiting the [website](https://marbits.icm.csic.es/) and don't forget to [cite marbits](faq#how-do-i-cite-marbits-in-my-scientific-work) and the Marine Bioinformactics Service in your scientific work. 
 
 ## Contents  
 
@@ -8,7 +8,6 @@ This is the documentation of the marbits HPC. Here you'll find information on ho
 - [New Marbits users start here!](newusers)   
 - [Log in to marbits](newusers#logging-in)  
 - [Log in to marbits outside of the local CMIMA network](tunnel).  
-- [biocluster users moving to marbits](migration).  
 
 **System overview**  
 - [Hardware](systemoverview). Hardware description and specs.  
