@@ -15,7 +15,7 @@ Your `/home` directory has a quota so that no one can take too much space by mis
 
 Marbits mounts two [Lustre](http://lustre.org/) parallel filesystems (`/mnt/lustre` and `/mnt/smart`) that are shared among several HPC clusters and services within the CMIMA. It allows parallel access to data, providing high speeds, and also distributes data among several servers and the redundancy also protects them.   
 
-** 🚨NOTICE🚨: `/mnt/lustre` is not reliable at the moment. Please use `/mnt/smart` for computation, but remove your things as soon as possible to leave space for others!**
+🚨**NOTICE**🚨: `/mnt/lustre` is not reliable at the moment. Please use `/mnt/smart` for computation, but remove your things as soon as possible to leave space for others!
 
 The Lustre filesystems are _not_ administered by Marbits, as it is a common resource for several CMIMA services. Please use them in a sensible way by following these guidelines:  
 
